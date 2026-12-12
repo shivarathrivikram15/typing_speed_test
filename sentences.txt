@@ -1,0 +1,19 @@
+# Format: level|sentence   (levels: easy, medium, hard). Add your own lines.
+easy|The sun rises in the east and sets in the west.
+easy|Practice a little every day and you will get better.
+easy|A good program is easy to read and easy to change.
+easy|We learn to code by writing code and fixing mistakes.
+easy|The quick brown fox jumps over the lazy dog.
+easy|My team is building a typing game for the hackathon.
+medium|Python uses indentation to group statements, so keep your spacing consistent.
+medium|A function should do one job well and have a name that explains it clearly.
+medium|Reading error messages carefully is the fastest way to find a bug in your code.
+medium|Lists are mutable, but tuples cannot be changed after they are created.
+medium|Version control lets a team work together without losing each other's changes.
+medium|Test your program with empty input, large input and unexpected input.
+hard|for i in range(10): print(f"Square of {i} is {i ** 2}")
+hard|result = [x * 3 for x in numbers if x % 2 == 0 and x > 10]
+hard|def greet(name: str = "World") -> str: return f"Hello, {name}!"
+hard|with open("data.csv", "r", encoding="utf-8") as f: rows = f.readlines()
+hard|scores = {"asha": 91, "ravi": 87}; best = max(scores, key=scores.get)
+hard|print(", ".join(sorted(set(names), key=len, reverse=True)))
